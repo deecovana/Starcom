@@ -36,36 +36,6 @@
       "health": 5.0
     },
     {
-      "moduleId": "DETECTOR_1",
-      "origin": {
-        "x": 0,
-        "y": 2
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 5.0
-    },
-    {
-      "moduleId": "SURVEYOR_1",
-      "origin": {
-        "x": 0,
-        "y": 3
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 3.0
-    },
-    {
-      "moduleId": "STABILIZER_2",
-      "origin": {
-        "x": 1,
-        "y": -1
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 8.0
-    },
-    {
       "moduleId": "REACTOR_1",
       "origin": {
         "x": 0,
@@ -86,16 +56,6 @@
       "health": 35.0
     },
     {
-      "moduleId": "ENGINE_1",
-      "origin": {
-        "x": -1,
-        "y": -3
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 8.0
-    },
-    {
       "moduleId": "REACTOR_1",
       "origin": {
         "x": 0,
@@ -104,26 +64,6 @@
       "rot": 0,
       "mirrored": false,
       "health": 5.0
-    },
-    {
-      "moduleId": "ENGINE_1",
-      "origin": {
-        "x": 1,
-        "y": -3
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 8.0
-    },
-    {
-      "moduleId": "ENGINE_1",
-      "origin": {
-        "x": 0,
-        "y": -3
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 8.0
     },
     {
       "moduleId": "REACTOR_1",
@@ -136,16 +76,6 @@
       "health": 5.0
     },
     {
-      "moduleId": "ENGINE_1",
-      "origin": {
-        "x": 2,
-        "y": -2
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 8.0
-    },
-    {
       "moduleId": "REACTOR_1",
       "origin": {
         "x": -2,
@@ -156,120 +86,190 @@
       "health": 5.0
     },
     {
-      "moduleId": "ENGINE_1",
+      "moduleId": "CONNECTOR_1",
+      "origin": {
+        "x": 2,
+        "y": -2
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 4.0
+    },
+    {
+      "moduleId": "CONNECTOR_1",
       "origin": {
         "x": -2,
         "y": -2
       },
       "rot": 0,
       "mirrored": false,
+      "health": 4.0
+    },
+    {
+      "moduleId": "ENGINE_1",
+      "origin": {
+        "x": 2,
+        "y": -3
+      },
+      "rot": 0,
+      "mirrored": false,
       "health": 8.0
     },
     {
-      "moduleId": "LATERAL_0",
+      "moduleId": "ENGINE_1",
       "origin": {
-        "x": -3,
-        "y": -1
+        "x": -2,
+        "y": -3
       },
       "rot": 0,
-      "mirrored": true,
-      "health": 2.0
+      "mirrored": false,
+      "health": 8.0
     },
     {
-      "moduleId": "PLASMA_1",
+      "moduleId": "DETECTOR_1",
+      "origin": {
+        "x": 0,
+        "y": 3
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 5.0
+    },
+    {
+      "moduleId": "REACTOR_1",
       "origin": {
         "x": 1,
         "y": 1
       },
       "rot": 0,
       "mirrored": false,
-      "health": 6.0
+      "health": 5.0
     },
     {
-      "moduleId": "PLASMA_1",
+      "moduleId": "REACTOR_1",
       "origin": {
         "x": -1,
         "y": 1
       },
       "rot": 0,
       "mirrored": false,
-      "health": 6.0
-    },
-    {
-      "moduleId": "LATERAL_0",
-      "origin": {
-        "x": 3,
-        "y": -1
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 2.0
-    },
-    {
-      "moduleId": "SLOPED_2",
-      "origin": {
-        "x": -1,
-        "y": 2
-      },
-      "rot": 1,
-      "mirrored": false,
-      "health": 30.0
-    },
-    {
-      "moduleId": "LATERAL_0",
-      "origin": {
-        "x": -3,
-        "y": -2
-      },
-      "rot": 0,
-      "mirrored": true,
-      "health": 2.0
-    },
-    {
-      "moduleId": "LATERAL_0",
-      "origin": {
-        "x": 3,
-        "y": -2
-      },
-      "rot": 0,
-      "mirrored": false,
-      "health": 2.0
-    },
-    {
-      "moduleId": "SLOPED_2",
-      "origin": {
-        "x": 1,
-        "y": 2
-      },
-      "rot": -1,
-      "mirrored": true,
-      "health": 30.0
+      "health": 5.0
     },
     {
       "moduleId": "PLASMA_2",
       "origin": {
-        "x": 3,
-        "y": 0
+        "x": 2,
+        "y": 1
       },
-      "rot": -2,
+      "rot": 4,
       "mirrored": false,
       "health": 12.0
     },
     {
-      "moduleId": "WING_4",
+      "moduleId": "PLASMA_2",
       "origin": {
-        "x": 5,
-        "y": 0
+        "x": -2,
+        "y": 1
+      },
+      "rot": 2,
+      "mirrored": false,
+      "health": 12.0
+    },
+    {
+      "moduleId": "ENGINE_2",
+      "origin": {
+        "x": -1,
+        "y": -3
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 28.0
+    },
+    {
+      "moduleId": "ENGINE_2",
+      "origin": {
+        "x": 1,
+        "y": -3
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 28.0
+    },
+    {
+      "moduleId": "LATERAL_0",
+      "origin": {
+        "x": 3,
+        "y": -1
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 2.0
+    },
+    {
+      "moduleId": "HEX_SLOPE_1",
+      "origin": {
+        "x": 0,
+        "y": 4
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 12.0
+    },
+    {
+      "moduleId": "HALF_0",
+      "origin": {
+        "x": 1,
+        "y": 4
+      },
+      "rot": 3,
+      "mirrored": false,
+      "health": 7.0
+    },
+    {
+      "moduleId": "HALF_0",
+      "origin": {
+        "x": -1,
+        "y": 4
+      },
+      "rot": -3,
+      "mirrored": false,
+      "health": 7.0
+    },
+    {
+      "moduleId": "LATERAL_0",
+      "origin": {
+        "x": -3,
+        "y": -1
       },
       "rot": 0,
       "mirrored": true,
+      "health": 2.0
+    },
+    {
+      "moduleId": "WING_4",
+      "origin": {
+        "x": -4,
+        "y": 2
+      },
+      "rot": 2,
+      "mirrored": true,
+      "health": 15.0
+    },
+    {
+      "moduleId": "WING_4",
+      "origin": {
+        "x": 4,
+        "y": 2
+      },
+      "rot": -2,
+      "mirrored": false,
       "health": 15.0
     },
     {
       "moduleId": "PLASMA_2",
       "origin": {
-        "x": -3,
-        "y": 0
+        "x": -1,
+        "y": 2
       },
       "rot": 2,
       "mirrored": false,
@@ -278,52 +278,122 @@
     {
       "moduleId": "SLOPED_2",
       "origin": {
-        "x": -4,
-        "y": 2
+        "x": -2,
+        "y": 4
       },
-      "rot": 7,
+      "rot": 1,
       "mirrored": false,
       "health": 30.0
     },
     {
-      "moduleId": "WING_4",
+      "moduleId": "PLASMA_2",
       "origin": {
-        "x": -5,
-        "y": 0
+        "x": 2,
+        "y": 3
       },
-      "rot": 0,
+      "rot": 1,
       "mirrored": false,
-      "health": 15.0
-    },
-    {
-      "moduleId": "WING_2",
-      "origin": {
-        "x": -3,
-        "y": 1
-      },
-      "rot": 0,
-      "mirrored": true,
-      "health": 4.0
+      "health": 12.0
     },
     {
       "moduleId": "SLOPED_2",
       "origin": {
-        "x": 4,
-        "y": 2
+        "x": 2,
+        "y": 4
       },
       "rot": 5,
       "mirrored": true,
       "health": 30.0
     },
     {
+      "moduleId": "SURVEYOR_1",
+      "origin": {
+        "x": 0,
+        "y": -3
+      },
+      "rot": 3,
+      "mirrored": false,
+      "health": 3.0
+    },
+    {
+      "moduleId": "STABILIZER_2",
+      "origin": {
+        "x": 0,
+        "y": 6
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 8.0
+    },
+    {
+      "moduleId": "CREW_2",
+      "origin": {
+        "x": 1,
+        "y": -1
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 35.0
+    },
+    {
       "moduleId": "WING_2",
       "origin": {
-        "x": 3,
-        "y": 1
+        "x": -1,
+        "y": 5
       },
       "rot": 0,
       "mirrored": false,
       "health": 4.0
+    },
+    {
+      "moduleId": "WING_2",
+      "origin": {
+        "x": 1,
+        "y": 5
+      },
+      "rot": 0,
+      "mirrored": true,
+      "health": 4.0
+    },
+    {
+      "moduleId": "ENGINE_2",
+      "origin": {
+        "x": 3,
+        "y": -2
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 28.0
+    },
+    {
+      "moduleId": "ENGINE_2",
+      "origin": {
+        "x": -3,
+        "y": -2
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 28.0
+    },
+    {
+      "moduleId": "LATERAL_0",
+      "origin": {
+        "x": 4,
+        "y": -2
+      },
+      "rot": 0,
+      "mirrored": false,
+      "health": 2.0
+    },
+    {
+      "moduleId": "LATERAL_0",
+      "origin": {
+        "x": -4,
+        "y": -2
+      },
+      "rot": 0,
+      "mirrored": true,
+      "health": 2.0
     }
   ],
   "scale": 0.0,

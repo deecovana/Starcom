@@ -8,15 +8,14 @@ Direct3D:
     Renderer: AMD Radeon(TM) Graphics (ID=0x1681)
     Vendor:   
     VRAM:     7010 MB
-    Driver:   32.0.11039.1005
+    Driver:   32.0.21043.5001
 Begin MonoManager ReloadAssembly
-- Completed reload, in  0.108 seconds
+- Completed reload, in  0.118 seconds
 <RI> Initializing input.
 <RI> Input initialized.
 D3D11 device created for Microsoft Media Foundation video decoding.
 <RI> Initialized touch support.
-Direct3D: detected that using refresh rate causes time drift. Will stop trusting refresh rate until the game window is moved.
-UnloadTime: 1.199600 ms
+UnloadTime: 0.746700 ms
 Preloader started, build Kepler (21556)
 Async progress 90%, attempting scene activation...
 Build Number: 21556
@@ -43,14 +42,75 @@ StoryId was null
 No starting story found: ''
 Bootstrapping custom stories...
 No starting location
+#9294 333,1028 sec: FPS: 29,99634 Mission Update: 0,0009318
+#18292 633,1068 sec: FPS: 29,99451 Mission Update: 0,00093755
+Attempting to set item tradeable that player has, but allowTakeFromPlayer is false DEFAULT.BEAM_COOLANT
+Attempting to set item tradeable that player has, but allowTakeFromPlayer is false DEFAULT.BEAM_LENS
+Duplicate log entry, skipping
+#27254 933,1257 sec: FPS: 30,00916 Mission Update: 0,00088958
+#36236 1233,147 sec: FPS: 30,02566 Mission Update: 0,0008934
+#45195 1533,169 sec: FPS: 30,00733 Mission Update: 0,00164107
+#54082 1833,203 sec: FPS: 29,97439 Mission Update: 0,00093606
+Cannot set command without ship
+#63067 2133,218 sec: FPS: 29,99268 Mission Update: 0,00094163
+#72038 2433,24 sec: FPS: 29,97073 Mission Update: 0,00106429
+Duplicate log entry, skipping
 Material ProgressFill doesn't have _Stencil property
 Material ProgressFill(Clone) doesn't have _Stencil property
+Material ProgressFill(Clone) doesn't have _Stencil property
+Material ProgressFill(Clone) doesn't have _Stencil property
+Material ProgressFill(Clone) doesn't have _Stencil property
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105a65.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z90.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z97.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a16-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a18-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a20-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a25-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\30a30-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\45a45-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 48a55.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 55a55.png
+Material ProgressFill(Clone) doesn't have _Stencil property
+#80987 2733,256 sec: FPS: 30,00733 Mission Update: 0,00097485
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105a65.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z90.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z97.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a16-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a18-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a20-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a25-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\30a30-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\45a45-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 48a55.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 55a55.png
+#89938 3033,26 sec: FPS: 29,96342 Mission Update: 0,00104938
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105a65.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z90.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\105z97.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a16-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a18-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a20-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\25a25-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\30a30-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\45a45-plazmoid.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 48a55.png
+No image file C:\Users\cheva\AppData\LocalLow\Wx3 Labs, LLC\Starcom Unknown Space\blueprints\Plazmoid Discoverer 55a55.png
+Clearing thermal vis
+#98911 3333,275 sec: FPS: 29,96342 Mission Update: 0,00097784
+Cannot begin survey: HOSTILES_NEAR
+Cannot begin survey: HOSTILES_NEAR
+Cannot begin survey: HOSTILES_NEAR
+#107796 3633,302 sec: FPS: 30,05871 Mission Update: 0,00092717
+Cannot begin survey: SURVEYOR_AWAY
+Cannot begin survey: SURVEYOR_AWAY
+Cannot begin survey: SURVEYOR_AWAY
 Setting up 8 worker threads for Enlighten.
-  Thread -> id: 1750 -> priority: 1 
-  Thread -> id: 13c8 -> priority: 1 
-  Thread -> id: 29a4 -> priority: 1 
-  Thread -> id: 3658 -> priority: 1 
-  Thread -> id: cac -> priority: 1 
-  Thread -> id: 710 -> priority: 1 
-  Thread -> id: 618 -> priority: 1 
-  Thread -> id: 15d8 -> priority: 1 
+  Thread -> id: 1c08 -> priority: 1 
+  Thread -> id: 1190 -> priority: 1 
+  Thread -> id: b44 -> priority: 1 
+  Thread -> id: 89c -> priority: 1 
+  Thread -> id: e08 -> priority: 1 
+  Thread -> id: 2458 -> priority: 1 
+  Thread -> id: 2094 -> priority: 1 
+  Thread -> id: 2fa4 -> priority: 1 
